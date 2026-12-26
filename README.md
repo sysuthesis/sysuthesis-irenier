@@ -1,5 +1,11 @@
 # `sysuthesis`: 中山大学学位论文 LaTeX 模板
 
+[SYSUThesis 模板合集](https://github.com/sysuthesis?tab=repositories) · [原仓库 irenier/sysuthesis](https://github.com/irenier/sysuthesis)
+
+**示例入口**　[test/sysuthesis-sample.tex](test/sysuthesis-sample.tex)。先安装 CTAN 的 sysuthesis 宏包，或按上游说明从 dtx 生成文档类。编译前请检查 `keytheorems.sty` 是否可用。
+
+本仓库保留上游版本，属于非官方模板。提交前请核对所在学院和年级的格式要求。
+
 [![build status](https://github.com/irenier/sysuthesis/actions/workflows/build.yml/badge.svg)](https://github.com/irenier/sysuthesis/actions/workflows/build.yml)
 [![GitHub Release](https://img.shields.io/github/v/release/irenier/sysuthesis)](https://github.com/irenier/sysuthesis/releases/latest)
 [![CTAN Version](https://img.shields.io/ctan/v/sysuthesis)](https://www.ctan.org/pkg/sysuthesis)
