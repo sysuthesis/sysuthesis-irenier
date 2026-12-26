@@ -6,6 +6,16 @@
 
 本仓库保留上游版本，属于非官方模板。提交前请核对所在学院和年级的格式要求。
 
+## 统一 Docker 编译
+
+在仓库根目录使用 Docker 和 POSIX shell（macOS、Linux 或 WSL）。首次运行会自动拉取[公共镜像](https://github.com/sysuthesis/texlive)。也可按镜像仓库的说明本地构建。
+
+```sh
+./build-docker
+```
+
+源码只读挂载，容器断网编译，成功后将 PDF 写入 `build/`。自动从 `sysuthesis.dtx` 提取类文件，输出 `sysuthesis-sample.pdf`。示例优先使用 gbt7714-numeric，旧版 TeX Live 回退到 gbt7714-numerical。缺少校徽 PDF 时模板会自动绘制。
+
 [![build status](https://github.com/irenier/sysuthesis/actions/workflows/build.yml/badge.svg)](https://github.com/irenier/sysuthesis/actions/workflows/build.yml)
 [![GitHub Release](https://img.shields.io/github/v/release/irenier/sysuthesis)](https://github.com/irenier/sysuthesis/releases/latest)
 [![CTAN Version](https://img.shields.io/ctan/v/sysuthesis)](https://www.ctan.org/pkg/sysuthesis)

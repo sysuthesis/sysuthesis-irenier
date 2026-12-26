@@ -38,9 +38,11 @@
 \sysusetup[bib]
   {
     backend  = bibtex,
-    style    = gbt7714-numeric,  % 旧版为 gbt7714-numerical
     resource = sysuthesis-sample
   }
+\IfFileExists{gbt7714-numeric.bst}
+  {\sysusetup[bib]{style=gbt7714-numeric}}
+  {\sysusetup[bib]{style=gbt7714-numerical}}
 % \sysusetup[bib]
 %   {
 %     backend  = biblatex,
